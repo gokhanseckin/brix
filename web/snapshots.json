@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:53:20.290Z",
+  "generatedAt": "2026-12-25T11:14:49.798Z",
   "chain": "ethereum",
   "contracts": {
     "iTRY": "0xb492B4aFD9658093694CF9452D5C272e8230F3B0",
@@ -27,9 +27,9 @@
     "rawUpdateCount": 241477,
     "daysWithUpdates": 111,
     "latest": {
-      "usdPerTry": 0.01947599,
-      "blockNumber": 35373787,
-      "timeStamp": 1798170798,
+      "usdPerTry": 0.0194824,
+      "blockNumber": 35400272,
+      "timeStamp": 1798197283,
       "source": "0x1b0FDa12D125B864756Bbf191ad20eaB10915a6F"
     },
     "tryUsdSamples": [
@@ -64790,8 +64790,8 @@
         "usd": 0.02080854
       },
       {
-        "t": 1798170600,
-        "usd": 0.01947599
+        "t": 1798197000,
+        "usd": 0.0194824
       }
     ],
     "dailyAvgUsdPerTry": [
@@ -65072,7 +65072,7 @@
       0.02080892428571428,
       0.02080892428571428,
       0.02080892428571428,
-      0.01947599
+      0.0194824
     ]
   },
   "apy7d": {
